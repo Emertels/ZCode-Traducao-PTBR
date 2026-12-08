@@ -1,7 +1,7 @@
-## ZCode 4.2.0 — Suporte Nativo Oficial a PT-BR — 08/12/2026
+## Aviso Oficial — ZCode com PT-BR Nativo (Z.ai) — 08/12/2026
 
-- **Suporte nativo oficial:** Validado no pacote oficial do **ZCode 4.2.0** que o aplicativo agora inclui suporte nativo completo a **Português (Brasil) (`pt-BR`)** diretamente de fábrica (`IntlProvider`, seletor de idiomas nas configurações, detecção automática do sistema e diálogos nativos do Electron).
-- **Status do pacote:** Não é mais necessário aplicar o patch de tradução no **ZCode 4.2.0** ou superior; o pacote permanece no repositório para versões anteriores (**3.x até 4.0.0**).
+- **Tradução oficial da própria desenvolvedora:** Validado na versão **4.2.0** do ZCode (ainda ausente até a **4.0.0**) que a própria empresa desenvolvedora (**Z.ai**) adicionou suporte nativo oficial ao idioma **Português (Brasil) (`pt-BR`)** diretamente no aplicativo oficial (configurações de idioma, `IntlProvider`, detecção automática do sistema e diálogos nativos do Electron).
+- **Status deste projeto:** Trata-se de um recurso oficial adicionado pela própria Z.ai, sem vínculo com este patch. Por isso, **não é mais necessário aplicar este pacote de tradução no ZCode 4.2.0+**, mantendo-se o repositório apenas para histórico e versões anteriores (**3.x até 4.0.0**).
 
 ---
 

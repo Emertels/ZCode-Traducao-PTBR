@@ -1,11 +1,15 @@
 ==============================================================================
-  AVISO IMPORTANTE — ZCODE 4.2.0+ AGORA TEM PORTUGUÊS (BRASIL) NATIVO!
+  AVISO — A PROPRIA Z.AI ADICIONOU PORTUGUES (BRASIL) NATIVO NO ZCODE!
 ==============================================================================
-  A partir da versão 4.2.0 (validado em 08/12/2026), o ZCode passou a incluir
-  suporte oficial nativo ao idioma Português (Brasil) (pt-BR) diretamente no
-  aplicativo. Se você está usando o ZCode 4.2.0 ou superior, não precisa mais
-  aplicar este pacote: basta selecionar "Português (Brasil)" nas configurações
-  do próprio ZCode. Este pacote continua disponível apenas para versões 3.x–4.0.0.
+  Confirmado no ZCode 4.2.0 (validado em 08/12/2026; ausente até a 4.0.0):
+  a própria empresa desenvolvedora do ZCode (Z.ai) passou a incluir suporte
+  oficial nativo a Português (Brasil) (pt-BR) diretamente no programa oficial.
+
+  Isso é um recurso oficial da própria Z.ai — não faz parte deste patch.
+  Por isso, no ZCode 4.2.0 ou superior você não precisa mais instalar esta
+  tradução: basta atualizar o ZCode e selecionar "Português (Brasil)" nas
+  configurações do próprio aplicativo. Este pacote permanece apenas como
+  histórico e para versões anteriores (3.x até 4.0.0).
 ==============================================================================
 
 VERSÃO ATUAL 1.5.0 — ZCode 3.17.1 — 30/10/2026
