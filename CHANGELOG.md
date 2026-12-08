@@ -1,4 +1,11 @@
-## v2.0.0 — ZCode 4.0.0 — 26/11/2026
+## ZCode 4.2.0 — Suporte Nativo Oficial a PT-BR — 08/12/2026
+
+- **Suporte nativo oficial:** Validado no pacote oficial do **ZCode 4.2.0** que o aplicativo agora inclui suporte nativo completo a **Português (Brasil) (`pt-BR`)** diretamente de fábrica (`IntlProvider`, seletor de idiomas nas configurações, detecção automática do sistema e diálogos nativos do Electron).
+- **Status do pacote:** Não é mais necessário aplicar o patch de tradução no **ZCode 4.2.0** ou superior; o pacote permanece no repositório para versões anteriores (**3.x até 4.0.0**).
+
+---
+
+## v1.6.0 — ZCode 4.0.0 — 26/11/2026
 
 ### Suporte Completo ao ZCode 4.0.0 (`patch-zcode4.cjs`)
 - Adicionado suporte dedicado à nova arquitetura do **ZCode 4.0.0** via `patch-zcode4.cjs`, acionado automaticamente pelo `patch-zcode.cjs` mantendo compatibilidade com versões 3.x e preservação do backup limpo em `_backups\4.0.0\app.asar`.

@@ -1,3 +1,13 @@
+==============================================================================
+  AVISO IMPORTANTE — ZCODE 4.2.0+ AGORA TEM PORTUGUÊS (BRASIL) NATIVO!
+==============================================================================
+  A partir da versão 4.2.0 (validado em 08/12/2026), o ZCode passou a incluir
+  suporte oficial nativo ao idioma Português (Brasil) (pt-BR) diretamente no
+  aplicativo. Se você está usando o ZCode 4.2.0 ou superior, não precisa mais
+  aplicar este pacote: basta selecionar "Português (Brasil)" nas configurações
+  do próprio ZCode. Este pacote continua disponível apenas para versões 3.x–4.0.0.
+==============================================================================
+
 VERSÃO ATUAL 1.5.0 — ZCode 3.17.1 — 30/10/2026
 CORREÇÃO LOCAL PÓS-RELEASE — 27/10/2026 (AINDA NÃO PUBLICADA)
 Acrescentadas as traduções “Models” → “Modelos”, “Effort” → “Esforço”, os selos “default/Default” → “padrão/Padrão” e os rótulos fixos “Turn execution failed”/“Bad Request” nos detalhes do erro. Para aplicar, feche o ZCode e execute Instalar-Traducao.bat. As correções ainda não estão no ZIP v1.5.0 publicado.

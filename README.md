@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **ZCode 4.2.0+ agora possui Português (Brasil) nativo!**
+>
+> A partir da versão **4.2.0** (validado em 08/12/2026), o próprio **ZCode** passou a oferecer suporte oficial nativo ao idioma **Português (Brasil) (`pt-BR`)** — incluindo o seletor de idiomas nas configurações, interface principal (`IntlProvider`), diálogos nativos do sistema e detecção automática de idioma `pt` / `pt-BR`.
+>
+> **Não é mais necessário instalar este patch a partir do ZCode 4.2.0.** Basta atualizar o ZCode e selecionar **Português (Brasil)** nas configurações do aplicativo. Este repositório permanece disponível como histórico e para quem utiliza versões anteriores (**3.x até 4.0.0**).
+
+---
+
 ## Versão atual: 1.5.0 — ZCode 3.17.1 — 30/10/2026
 
 ### Correção local pós-release — 27/10/2026 (ainda não publicada)
