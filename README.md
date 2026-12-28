@@ -9,9 +9,7 @@
 
 ## Versão atual: 1.5.0 — ZCode 3.17.1 — 30/10/2026
 
-### Correção local pós-release — 27/10/2026 (ainda não publicada)
-
-Acrescentadas A tradução v1.5.0 foi aplicada à instalação atual do ZCode 3.17.1; o ZIP desta versão reúne os scripts e o dicionário atualizados.
+A tradução v1.5.0 foi aplicada à instalação atual do ZCode 3.17.1; o ZIP desta versão reúne os scripts e o dicionário atualizados.
 
 315 traduções adicionadas desde a v1.4.0; catálogo 3.17.1 auditado; marketplace coberto com 26 mapeamentos dinâmicos, instalador validado e backup limpo da versão preservado.
 
@@ -197,7 +195,7 @@ Se desejar retornar o ZCode exatamente para o estado original em inglês/chinês
 
 ---
 
-## 🛡️ Sistema de Backup Modular e Segurança
+## 🛡 Sistema de Backup Modular e Segurança
 
 * **Backup de Fábrica Modular por Versão:** Antes de qualquer alteração, o instalador preserva o arquivo `app.asar` original de fábrica na pasta com a versão exata:
   `<pasta-do-ZCode>\_backups\<versão>\app.asar`.
@@ -229,7 +227,7 @@ Se desejar retornar o ZCode exatamente para o estado original em inglês/chinês
 
 ---
 
-## ✍️ Créditos e Autoria
+## ✍ Créditos e Autoria
 
 * **Tradução PTBR - Emerson Teles**
 * **Arquitetura do Patcher e Engenharia:** Emerson Teles
